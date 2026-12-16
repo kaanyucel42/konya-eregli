@@ -1,0 +1,731 @@
+/* =================================================
+   Konya Ereğli - stil dosyası
+   Kaan Yücel - Web Teknolojileri Dönem Ödevi
+
+   Tasarım fikri:
+   - Logo, Ereğli tren garının üstündeki tabela gibi
+   - Kiraz kırmızısı (Ereğli kirazı) ve buğday sarısı (ova)
+   - Başlıklarda Bitter, metinlerde Source Sans 3
+   ================================================= */
+
+:root {
+    --zemin: #f3f2ee;
+    --beyaz: #ffffff;
+    --yazi: #23221f;
+    --gri: #6a675f;
+    --cizgi: #d9d6cc;
+    --kiraz: #a3182f;
+    --kiraz-koyu: #7d1023;
+    --bugday: #d9b45a;
+    --zeytin: #4b5a2e;
+
+    --baslik: "Bitter", Georgia, serif;
+    --metin: "Source Sans 3", Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Kısa sayfalarda da alt bilgi en altta dursun */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--zemin);
+    color: var(--yazi);
+    font-family: var(--metin);
+    font-size: 18px;
+    line-height: 1.65;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: var(--kiraz);
+}
+
+a:hover {
+    color: var(--kiraz-koyu);
+}
+
+h1, h2, h3 {
+    font-family: var(--baslik);
+    line-height: 1.2;
+}
+
+main {
+    flex: 1;
+}
+
+.icerik {
+    width: 92%;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+/* ---------- Üst şerit ve menü ---------- */
+
+.ust {
+    background-color: var(--beyaz);
+    border-top: 6px solid var(--kiraz);
+    border-bottom: 1px solid var(--cizgi);
+}
+
+.ust .icerik {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 14px 0;
+}
+
+/* Logo: istasyon tabelası gibi çerçeveli kutu */
+.tabela {
+    display: inline-block;
+    border: 3px double var(--yazi);
+    padding: 4px 16px;
+    font-family: var(--baslik);
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: 4px;
+    color: var(--yazi);
+    text-decoration: none;
+    background-color: var(--beyaz);
+}
+
+.tabela span {
+    color: var(--kiraz);
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 6px;
+}
+
+.menu a {
+    display: block;
+    padding: 6px 14px;
+    color: var(--yazi);
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 4px;
+}
+
+.menu a:hover {
+    background-color: var(--zemin);
+}
+
+/* Bulunduğumuz sayfa kırmızı zeminli olur */
+.menu a.secili {
+    background-color: var(--kiraz);
+    color: var(--beyaz);
+}
+
+/* ---------- Ana sayfa: giriş ---------- */
+
+.giris {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    padding: 60px 0;
+}
+
+.giris h1 {
+    font-size: 64px;
+    margin-bottom: 6px;
+}
+
+.giris h1 span {
+    color: var(--kiraz);
+}
+
+.okunus {
+    font-family: var(--baslik);
+    font-style: italic;
+    color: var(--gri);
+    margin-bottom: 22px;
+}
+
+.giris p + p {
+    margin-top: 14px;
+}
+
+.giris figure img {
+    border: 8px solid var(--beyaz);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    transform: rotate(1.5deg);
+}
+
+figcaption {
+    font-size: 14px;
+    color: var(--gri);
+    margin-top: 8px;
+}
+
+figcaption a {
+    color: var(--gri);
+}
+
+/* ---------- Bir bakışta (sayılar) ---------- */
+
+.rakamlar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background-color: var(--yazi);
+    color: var(--beyaz);
+    margin-bottom: 60px;
+}
+
+.rakamlar div {
+    padding: 22px 24px;
+    border-right: 1px solid #444;
+}
+
+.rakamlar div:last-child {
+    border-right: none;
+}
+
+.rakamlar dt {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--bugday);
+}
+
+.rakamlar dd {
+    font-family: var(--baslik);
+    font-size: 26px;
+    font-weight: 700;
+}
+
+/* ---------- Bölümler ---------- */
+
+.bolum {
+    margin-bottom: 70px;
+}
+
+.bolum > h2 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.bolum > .aciklama {
+    color: var(--gri);
+    max-width: 700px;
+    margin-bottom: 28px;
+}
+
+/* Ana sayfadaki üç bağlantı kartı */
+.kartlar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;
+}
+
+.kart {
+    background-color: var(--beyaz);
+    border: 1px solid var(--cizgi);
+    text-decoration: none;
+    color: var(--yazi);
+    display: block;
+}
+
+.kart img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.kart div {
+    padding: 18px 20px 22px;
+}
+
+.kart h3 {
+    font-size: 22px;
+    color: var(--kiraz);
+    margin-bottom: 6px;
+}
+
+.kart:hover {
+    border-color: var(--kiraz);
+}
+
+.kart:hover h3 {
+    text-decoration: underline;
+}
+
+/* Kiraz kutusu */
+.kiraz-kutu {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 26px;
+    align-items: center;
+    background-color: var(--beyaz);
+    border-left: 8px solid var(--kiraz);
+    padding: 26px 30px;
+}
+
+/* CSS ile çizilmiş iki kiraz */
+.kiraz-cizim {
+    position: relative;
+    width: 110px;
+    height: 100px;
+}
+
+.kiraz-cizim span {
+    position: absolute;
+    bottom: 0;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background-color: var(--kiraz);
+}
+
+.kiraz-cizim span:first-child {
+    left: 6px;
+}
+
+.kiraz-cizim span:last-child {
+    right: 10px;
+    bottom: 8px;
+}
+
+/* Kirazların sapı */
+.kiraz-cizim::before {
+    content: "";
+    position: absolute;
+    left: 28px;
+    top: 4px;
+    width: 52px;
+    height: 56px;
+    border-top: 4px solid var(--zeytin);
+    border-left: 4px solid var(--zeytin);
+    border-radius: 40px 0 0 0;
+}
+
+.kiraz-kutu h2 {
+    font-size: 28px;
+    margin-bottom: 6px;
+}
+
+/* ---------- İç sayfa başlığı ---------- */
+
+.sayfa-ust {
+    padding: 50px 0 34px;
+    margin-bottom: 40px;
+    border-bottom: 3px solid var(--yazi);
+}
+
+.sayfa-ust h1 {
+    font-size: 52px;
+}
+
+.sayfa-ust p {
+    color: var(--gri);
+    max-width: 680px;
+    margin-top: 8px;
+}
+
+/* ---------- Tarih sayfası ---------- */
+
+.isim-kutu {
+    background-color: var(--beyaz);
+    border: 1px solid var(--cizgi);
+    padding: 26px 30px;
+    margin-bottom: 50px;
+}
+
+.isim-kutu h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+/* Adın değişimi: Herakleion → Ereğli */
+.isim-yolu {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 14px 0;
+}
+
+.isim-yolu li {
+    font-family: var(--baslik);
+    background-color: var(--zemin);
+    padding: 4px 12px;
+}
+
+.isim-yolu li:not(:last-child)::after {
+    content: " →";
+    color: var(--kiraz);
+}
+
+.isim-yolu li:last-child {
+    background-color: var(--kiraz);
+    color: var(--beyaz);
+}
+
+/* Dönemler tablosu */
+.donemler {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--beyaz);
+}
+
+.donemler caption {
+    text-align: left;
+    font-family: var(--baslik);
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.donemler th,
+.donemler td {
+    padding: 14px 18px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--cizgi);
+}
+
+.donemler thead th {
+    background-color: var(--yazi);
+    color: var(--beyaz);
+    font-weight: 600;
+}
+
+.donemler tbody th {
+    color: var(--kiraz);
+    white-space: nowrap;
+    font-family: var(--baslik);
+}
+
+/* Eski fotoğraflar: siyah beyaz, kartpostal çerçeveli */
+.eski-fotolar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.eski-fotolar figure {
+    background-color: var(--beyaz);
+    padding: 14px 14px 10px;
+    border: 1px solid var(--cizgi);
+}
+
+.eski-fotolar img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    filter: sepia(30%);
+}
+
+/* ---------- Gezilecek yerler ---------- */
+
+.yerler {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px 34px;
+}
+
+.yer img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.yer h2 {
+    font-size: 27px;
+    margin: 14px 0 2px;
+}
+
+/* Aynı kartta arka arkaya gelen paragraflar arasında boşluk */
+.yer p + p {
+    margin-top: 10px;
+}
+
+.yer .uzaklik {
+    display: inline-block;
+    background-color: var(--bugday);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 1px 10px;
+    margin-bottom: 10px;
+}
+
+/* Büyük öne çıkan yer: iki sütunu kaplar */
+.yer.genis {
+    grid-column: span 2;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 34px;
+    align-items: center;
+    background-color: var(--beyaz);
+    padding: 24px;
+}
+
+.yer.genis img {
+    aspect-ratio: 3 / 4;
+}
+
+/* ---------- İletişim ---------- */
+
+.iletisim-duzen {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 40px;
+    margin-bottom: 70px;
+}
+
+form {
+    background-color: var(--beyaz);
+    border: 1px solid var(--cizgi);
+    border-top: 6px solid var(--kiraz);
+    padding: 28px;
+}
+
+.satir {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-family: var(--metin);
+    font-size: 17px;
+    color: var(--yazi);
+    background-color: var(--zemin);
+    border: 1px solid var(--cizgi);
+    border-radius: 4px;
+}
+
+textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--kiraz);
+    background-color: var(--beyaz);
+}
+
+/* Zorunlu alanların yanındaki yıldız */
+.zorunlu {
+    color: var(--kiraz);
+}
+
+.radyolar {
+    border: none;
+    margin-bottom: 18px;
+}
+
+.radyolar legend {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.radyolar label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 400;
+    margin-right: 18px;
+}
+
+.radyolar input {
+    accent-color: var(--kiraz);
+}
+
+.gonder {
+    background-color: var(--kiraz);
+    color: var(--beyaz);
+    border: none;
+    padding: 12px 34px;
+    font-family: var(--baslik);
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.gonder:hover {
+    background-color: var(--kiraz-koyu);
+}
+
+.bilgi-kutusu {
+    background-color: var(--yazi);
+    color: var(--beyaz);
+    padding: 28px;
+}
+
+.bilgi-kutusu h2 {
+    color: var(--bugday);
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.bilgi-kutusu ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.bilgi-kutusu li {
+    margin-bottom: 8px;
+}
+
+.bilgi-kutusu a {
+    color: var(--bugday);
+}
+
+/* Teşekkür sayfası */
+.tesekkur {
+    text-align: center;
+    padding: 90px 0;
+}
+
+.tesekkur h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.tesekkur p {
+    color: var(--gri);
+    margin-bottom: 26px;
+}
+
+.dugme {
+    display: inline-block;
+    background-color: var(--kiraz);
+    color: var(--beyaz);
+    padding: 10px 28px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 4px;
+}
+
+.dugme:hover {
+    background-color: var(--kiraz-koyu);
+    color: var(--beyaz);
+}
+
+/* ---------- Alt bilgi ---------- */
+
+.alt {
+    background-color: var(--beyaz);
+    border-top: 1px solid var(--cizgi);
+    padding: 30px 0;
+    font-size: 15px;
+    color: var(--gri);
+}
+
+.alt .icerik {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.alt ul {
+    list-style: none;
+    display: flex;
+    gap: 18px;
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 860px) {
+    .giris,
+    .iletisim-duzen {
+        grid-template-columns: 1fr;
+    }
+
+    .rakamlar {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .rakamlar div:nth-child(2) {
+        border-right: none;
+    }
+
+    .kartlar {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .yerler {
+        grid-template-columns: 1fr;
+    }
+
+    .yer.genis {
+        grid-column: auto;
+        grid-template-columns: 1fr;
+    }
+
+    .yer.genis img {
+        aspect-ratio: 3 / 2;
+    }
+}
+
+/* ---------- Telefon ---------- */
+
+@media (max-width: 600px) {
+    body {
+        font-size: 17px;
+    }
+
+    /* Menü logonun altına iner, sığmayan bağlantılar alt satıra geçer */
+    .ust .icerik {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .menu ul {
+        flex-wrap: wrap;
+        gap: 4px;
+    }
+
+    .menu a {
+        padding: 5px 10px;
+    }
+
+    .giris h1 {
+        font-size: 46px;
+    }
+
+    .sayfa-ust h1 {
+        font-size: 38px;
+    }
+
+    .kartlar,
+    .eski-fotolar {
+        grid-template-columns: 1fr;
+    }
+
+    .kiraz-kutu {
+        grid-template-columns: 1fr;
+    }
+
+    .donemler tbody th {
+        white-space: normal;
+    }
+}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Konya Ereğli sitesi iletişim formu.">
+    <title>Konya Ereğli | İletişim</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/stil.css">
+</head>
+
+<body>
+
+    <header class="ust">
+        <div class="icerik">
+            <a href="index.html" class="tabela">ERE<span>Ğ</span>Lİ</a>
+            <nav class="menu">
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="tarih.html">Tarih</a></li>
+                    <li><a href="gezilecek-yerler.html">Gezilecek Yerler</a></li>
+                    <li><a href="iletisim.html" class="secili">İletişim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="icerik">
+
+        <section class="sayfa-ust">
+            <h1>İletişim</h1>
+            <p>Ereğli hakkında bir sorun, önerin ya da anlatmak istediğin bir anın varsa yaz.</p>
+        </section>
+
+        <div class="iletisim-duzen">
+
+            <!-- Form gönderilince tesekkurler.html sayfası açılır -->
+            <form action="tesekkurler.html" method="get">
+
+                <div class="satir">
+                    <label for="ad">Adın Soyadın <span class="zorunlu">*</span></label>
+                    <input type="text" id="ad" name="ad" required minlength="3">
+                </div>
+
+                <div class="satir">
+                    <label for="eposta">E-posta <span class="zorunlu">*</span></label>
+                    <input type="email" id="eposta" name="eposta" placeholder="ornek@mail.com" required>
+                </div>
+
+                <div class="satir">
+                    <label for="konu">Konu</label>
+                    <select id="konu" name="konu">
+                        <option value="soru">Bir sorum var</option>
+                        <option value="oneri">Siteye öneri</option>
+                        <option value="ani">Ereğli'den bir anım var</option>
+                    </select>
+                </div>
+
+                <fieldset class="radyolar">
+                    <legend>Ereğli'ye daha önce geldin mi?</legend>
+                    <label><input type="radio" name="geldi" value="evet"> Evet</label>
+                    <label><input type="radio" name="geldi" value="hayir"> Hayır</label>
+                    <label><input type="radio" name="geldi" value="ereglili" checked> Zaten Ereğliliyim</label>
+                </fieldset>
+
+                <div class="satir">
+                    <label for="mesaj">Mesajın <span class="zorunlu">*</span></label>
+                    <textarea id="mesaj" name="mesaj" required minlength="10" placeholder="Buraya yaz..."></textarea>
+                </div>
+
+                <button type="submit" class="gonder">Gönder</button>
+            </form>
+
+            <aside class="bilgi-kutusu">
+                <h2>Ereğli'ye nasıl gelinir?</h2>
+                <ul>
+                    <li><strong>Karayolu:</strong> Konya'dan 153 km.</li>
+                    <li><strong>Tren:</strong> Ereğli, Konya ile Adana arasındaki demiryolunun üzerinde.</li>
+                </ul>
+
+                <h2>Ne zaman gelinir?</h2>
+                <p>
+                    Kiraz için yaz başı, Akgöl'deki kuşlar için ilkbahar ya da sonbahar.
+                    Kışın İç Anadolu'nun soğuğunu unutma.
+                </p>
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer class="alt">
+        <div class="icerik">
+            <p>© 2026 Kaan Yücel · Web Teknolojileri dönem ödevi</p>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="tarih.html">Tarih</a></li>
+                <li><a href="gezilecek-yerler.html">Gezilecek Yerler</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+</html>
